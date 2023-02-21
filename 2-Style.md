@@ -4,15 +4,15 @@ The visual style of the game has two major influences:
 
 Star Fox for the SNES,
 
-![](/art/starfox1.gif)
+![](./art/starfox1.gif)
 
-![](/art/starfox2.gif)
+![](./art/starfox2.gif)
 
 and the Synthwave music genre.
 
-![](/art/synthwave1.gif)
+![](./art/synthwave1.gif)
 
-![](/art/synthwave2.gif)
+![](./art/synthwave2.gif)
 
 Secondary influences include:
 
@@ -33,5 +33,5 @@ Secondary influences include:
 
 Just grabbing a few of these.
 
-![](/art/pallettes.drawio.png)
+![](./art/pallettes.drawio.png)
 

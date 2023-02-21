@@ -32,4 +32,4 @@ Core:
     
 ### Control Scheme
 
-![](/controls/controls.drawio.png)
+![](./controls/controls.drawio.png)
