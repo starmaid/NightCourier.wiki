@@ -2,7 +2,23 @@
 
 This is the development plan for the game. I am ignoring github issues for now because I'm the only one working on it, and I can work from a list just fine.
 
+The final goal is to distribute on Itch.io for friends and stuff. Not for money or anything, but it will be nice to get out there. If I don't use commercial assets till the end, could get money out of it?
+
+## Vertical Slice
+
+Playtest and proof of concept.
+
+- One Location
+- One GameMode
+- One Plane
+- Three weapons
+- Main menu: Start + Quit
+- Basic sounds
+- Copyrighted music. IDGAF
+
 ## Minimum Viable Product
+
+I would be comfortable saying this is 'Done' and this includes polished assets and sounds etc.
 
 - Two limited-scope locations
 
@@ -40,7 +56,8 @@ This is the development plan for the game. I am ignoring github issues for now b
 - Two graphics modes, HIGH and LOW
 
     This one is subject to change. If the lowest power PC I am aiming for can play the high graphics, this is not needed.
-
+- Basic sounds
+- Maybe still copyrighted music?
 
 ## The Ultimate Version
 
@@ -76,7 +93,9 @@ This is the development plan for the game. I am ignoring github issues for now b
 
 - Main Menu
 
-    Saved game that you progress and unlock. Select loadout. Start Missions in order.
+    Saved game that you progress and unlock. Select loadout. Start Missions in order. Stylized menu UI
     
 - Controls can be rebound
 - Actual graphics settings
+- Good sounds
+- 👀 Original music???
