@@ -14,7 +14,48 @@ Playtest and proof of concept.
 - Three weapons
 - Main menu: Start + Quit
 - Basic sounds
-- Copyrighted music. IDGAF
+- Copyrighted synthwave music. IDGAF
+
+### Tasks
+
+These things still have to be done to get to a vertical slice that makes me happy
+
+1. Rework the graphics completely. This game needs to be a demonstration of my graphics programming skills.
+
+    - Screen effects
+        - fuzz and haze
+        - bloom
+    - Geometry shaders
+        - dynamic gradients on geometry
+        - weird lighting stuff maybe, get the material properties to look 'right'
+    - Better particle effects
+        - ship engine trail
+        - bullets
+        - damaged ship effect
+    - redo sky
+        - either settle colors better on unreals sky or make our own
+        - add clouds, lopoly instanced geometry
+    - redo ground
+        - add a lopoly ocean material
+        - add one tree model. just one. fewest polygons as possible
+        - grass-forest-snow
+        - add pipeline models
+        - maybe wildfire effect
+    - add postprocessing effect on events
+        - something on laser fire
+        - something on damage take
+        - something on boost
+        - something on low ground proximity
+        - something on death
+
+2. Limit the combat
+
+    - Add an altitude height and instant explosion death above it
+        
+        this one is due to "relatavistic railgun" that can hit you above [arbitrary altitude]
+
+    - lock higher speeds behind a boost button
+
 
 ## Minimum Viable Product
 
@@ -64,10 +105,6 @@ I would be comfortable saying this is 'Done' and this includes polished assets a
 - Single, massive map with 10 named locations
 
     I want the user to actually have to fly between locations. This may be supplemented with a fast travel, but I feel like that would make the world much cooler.
-
-- You can get out of your plane
-
-    I want the user to be able to leave their plane at any point. Skydiving, stealing parked enemy planes, evading, even just walking around. It would be cool.
 
 - More gamemodes
 
